@@ -1,0 +1,25 @@
+no - нет
+woman - женщина
+week - неделя
+year - год
+city - город
+goodbye - до свидания
+thank you - спасибо
+sun - солнце
+sorry - извини
+car - автомобиль
+man - мужчина
+day - день
+star - звезда
+yes - да
+night - ночь
+please - пожалуйста
+water - вода
+food - еда
+home - дом
+moon - луна
+month - месяц
+person - человек
+hello - привет
+time - время
+child - ребенок
